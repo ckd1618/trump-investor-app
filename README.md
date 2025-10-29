@@ -1,1 +1,0 @@
-# trump-investor-app
